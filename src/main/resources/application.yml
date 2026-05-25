@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: configserver
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/akki1e9/app-configuration
+
+server:
+  port: 8888    
